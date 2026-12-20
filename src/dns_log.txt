@@ -1,0 +1,5 @@
+[19:41:25] FORWARDED A    google.com                125.05 ms  (client: 127.0.0.1)
+[19:41:40] FORWARDED A    instagram.com              68.04 ms  (client: 127.0.0.1)
+[19:42:02] BLOCKED   A    instagram.com               0.19 ms  (client: 127.0.0.1)
+[19:42:19] BLOCKED   A    facebook.com                0.10 ms  (client: 127.0.0.1)
+[19:42:38] FORWARDED A    facebook.com               82.13 ms  (client: 127.0.0.1)
